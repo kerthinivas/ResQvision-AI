@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <rect width="960" height="600" fill="#182a38" />
+  <!-- Coastline and storm surge -->
+  <path d="M0,410 Q220,360 440,420 T960,370 L960,600 L0,600 Z" fill="#0e3a52" />
+  <path d="M0,385 Q240,340 460,400 T960,350" fill="none" stroke="#7dd3fc" stroke-width="5" opacity="0.55" />
+  <!-- Wind-swept coastal zone -->
+  <rect x="0" y="0" width="960" height="370" fill="#23322f" opacity="0.6" />
+  <!-- Coastal highway -->
+  <path d="M0,255 Q340,220 640,260 T960,235" fill="none" stroke="#475569" stroke-width="26" />
+  <!-- Roof-damaged coastal buildings -->
+  <rect x="95" y="110" width="84" height="58" fill="#64748b" />
+  <polygon points="95,110 145,110 130,168 95,168" fill="#ea580c" opacity="0.85" />
+  <rect x="245" y="95" width="92" height="62" fill="#475569" />
+  <polygon points="245,95 290,95 270,157 245,157" fill="#b45309" />
+  <rect x="470" y="118" width="86" height="56" fill="#334155" />
+  <rect x="640" y="88" width="104" height="66" fill="#475569" />
+  <rect x="780" y="128" width="82" height="54" fill="#0369a1" />
+  <!-- Downed trees across highway -->
+  <circle cx="385" cy="242" r="22" fill="#15803d" opacity="0.9" />
+  <rect x="380" y="238" width="46" height="8" rx="3" transform="rotate(24 380 238)" fill="#78350f" />
+  <circle cx="710" cy="248" r="19" fill="#166534" opacity="0.9" />
+  <rect x="698" y="242" width="40" height="7" rx="3" transform="rotate(-18 698 242)" fill="#78350f" />
+  <!-- Displaced boats / vehicles -->
+  <polygon points="260,330 305,320 315,338 268,348" fill="#e2e8f0" />
+  <polygon points="565,305 612,298 618,316 570,322" fill="#f59e0b" />
+  <rect x="16" y="16" width="318" height="28" rx="4" fill="#070d19" opacity="0.78" />
+  <text x="26" y="34" fill="#fbbf24" font-family="monospace" font-size="12">DEMO SAMPLE // CYCLONE COASTAL CORRIDOR</text>
+</svg>

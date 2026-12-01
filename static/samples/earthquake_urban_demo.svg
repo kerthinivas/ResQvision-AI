@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <rect width="960" height="600" fill="#1f242d" />
+  <!-- Urban city blocks -->
+  <rect x="40" y="40" width="250" height="220" rx="4" fill="#2b313c" />
+  <rect x="340" y="40" width="280" height="220" rx="4" fill="#2a303a" />
+  <rect x="670" y="40" width="250" height="220" rx="4" fill="#2d333e" />
+  <rect x="40" y="320" width="250" height="240" rx="4" fill="#292f39" />
+  <rect x="340" y="320" width="280" height="240" rx="4" fill="#2d3440" />
+  <rect x="670" y="320" width="250" height="240" rx="4" fill="#272d36" />
+  <!-- Road grid -->
+  <rect x="0" y="272" width="960" height="36" fill="#3a4250" />
+  <rect x="298" y="0" width="32" height="600" fill="#3a4250" />
+  <rect x="630" y="0" width="30" height="600" fill="#3a4250" />
+  <!-- Collapsed rubble fields -->
+  <polygon points="360,130 480,115 510,220 350,235" fill="#78716c" />
+  <polygon points="385,150 455,140 475,195 375,205" fill="#a8a29e" />
+  <polygon points="415,245 535,255 520,320 390,312" fill="#8c7a6b" opacity="0.92" />
+  <polygon points="145,355 265,345 278,465 135,475" fill="#7c6f64" />
+  <polygon points="168,380 245,375 250,435 162,440" fill="#a8a29e" />
+  <!-- Partially damaged roofs -->
+  <rect x="75" y="70" width="85" height="65" fill="#52525b" />
+  <rect x="180" y="85" width="75" height="55" fill="#64748b" />
+  <rect x="525" y="65" width="75" height="62" fill="#57534e" />
+  <rect x="705" y="75" width="92" height="68" fill="#475569" />
+  <rect x="720" y="165" width="110" height="62" fill="#64748b" />
+  <rect x="700" y="360" width="165" height="125" fill="#365314" opacity="0.65" />
+  <!-- Road fractures & debris -->
+  <path d="M298,285 L340,295 L380,280 L430,298" fill="none" stroke="#d6d3d1" stroke-width="4" />
+  <circle cx="322" cy="292" r="14" fill="#9ca3af" opacity="0.85" />
+  <circle cx="344" cy="285" r="10" fill="#78716c" opacity="0.9" />
+  <!-- Vehicles -->
+  <rect x="140" y="282" width="24" height="12" rx="2" fill="#f59e0b" />
+  <rect x="638" y="405" width="12" height="24" rx="2" fill="#e2e8f0" />
+  <rect x="16" y="16" width="310" height="28" rx="4" fill="#070d19" opacity="0.78" />
+  <text x="26" y="34" fill="#fbbf24" font-family="monospace" font-size="12">DEMO SAMPLE // EARTHQUAKE URBAN GRID</text>
+</svg>
