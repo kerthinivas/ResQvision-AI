@@ -1,52 +1,55 @@
-# ResQVision AI
+ResQVision AI
 
-**Agentic AI-Powered Disaster Assessment and Emergency Response System (Hackathon Prototype)**
+Multi-Agent AI Disaster Intelligence and Damage Assessment Dashboard
 
-ResQVision AI is a zero-dependency, locally runnable emergency intelligence dashboard demonstrating how aerial/drone imagery inspection, geospatial context, and a 5-agent reasoning pipeline can assist human disaster responders.
+ResQVision AI is a disaster intelligence dashboard prototype designed to demonstrate how an agent-based AI workflow can assist with disaster image assessment, damage analysis, geographic visualization and emergency response prioritization.
 
-> **Important Prototype Disclaimer:**  
-> This application is a time-limited hackathon MVP. **Object detections, bounding boxes, damage severities, geographic coordinates, and nearby facility markers are SIMULATED DEMO outputs** (`data_source: SIMULATED_DEMO`). Real-time satellite feeds, live drone telemetry, GPS georeferencing, and neural-network CV inference are not performed. Uploaded images *do* undergo real client-side HTML5 Canvas pixel inspection (dimensions, luminance, contrast, and color-band ratios) to condition the demo pipeline.
+Problem Statement
 
----
+During disasters such as floods, earthquakes and cyclones, identifying affected areas and prioritizing response actions can be challenging. Disaster information may be scattered across multiple sources, making assessment and decision-making difficult.
 
-## Tech Stack
+Proposed Solution
 
-- **Backend:** Python 3.14 standard library (`http.server.ThreadingHTTPServer`, `json`, `csv`, `hashlib`, `pathlib`)
-- **Frontend:** Vanilla HTML5, CSS3, ES6+ JavaScript, HTML5 Canvas (pixel telemetry + bounding-box overlay), and interactive SVG tactical mapping
-- **Persistence:** Local JSON store in `data/assessments.json` (auto-seeded with Flood and Earthquake demo scenarios)
+ResQVision AI demonstrates a multi-agent workflow that processes disaster scenario information, presents illustrative damage observations, visualizes assessment areas and organizes response priorities through an interactive dashboard.
 
-No external Node packages, Python pip dependencies, databases, or API keys are required.
+Key Features
 
----
+- Disaster scenario selection
+- Image assessment interface
+- Illustrative damage assessment
+- Geographic visualization
+- Multi-agent workflow demonstration
+- Priority assessment
+- Response report generation
+- Data export options
 
-## Running Locally
+AI Agent Workflow
 
-```bash
-cd resqvision-ai
-python server.py --port 8080
-```
+1. Vision Analyst – Demonstrates visual observation and image assessment.
+2. Damage Analyst – Organizes illustrative damage categories.
+3. Geo Analyst – Presents geographic assessment information.
+4. Priority Analyst – Demonstrates response prioritization.
+5. Response Coordinator – Organizes the assessment into a response report.
 
-Then open **http://127.0.0.1:8080** in your browser.
+Demo Scenarios
 
----
+- Flood Coastal
+- Earthquake Grid
+- Cyclone Harbor
 
-## Core Capabilities
+Technology Stack
 
-1. **Overview Dashboard:** Assessment status, images analysed, simulated objects detected, affected area indicator, priority summary, detection breakdown chart, and recent assessments table.
-2. **Image Input & Telemetry:** Drag-and-drop or file-picker upload (`PNG`, `JPG`, `WEBP`, `SVG`) plus 3 built-in offline demo scenarios (`Flood`, `Earthquake`, `Cyclone`), input validation, error handling, image preview, toggleable simulated bounding-box overlay, and measured Canvas pixel telemetry.
-3. **5-Agent Sequential Pipeline:**
-   - **Vision Analyst:** Organises measured image telemetry and simulated visible object detections.
-   - **Damage Analyst:** Categorises building, road/access, and people/vehicle observations with confidence & uncertainty bounds.
-   - **Geo Analyst:** Anchors the reported location to illustrative demo zones and nearby demo facilities.
-   - **Priority Analyst:** Ranks P1/P2/P3 priorities backed by upstream evidence and uncertainty caveats.
-   - **Response Coordinator:** Synthesises a human-review decision-support report.
-4. **Interactive Tactical Map View:** Zoom, drag-pan, layer toggles (Affected Zones, Detection Markers, Nearby Facilities), and click-to-inspect markers with clearly labelled `DEMO COORDINATES`.
-5. **Data Export:** Download detection records as **CSV** or **GeoJSON** (`object_class`, `bounding_box`, `latitude`, `longitude`, `timestamp`, `confidence`, `data_source: SIMULATED_DEMO`).
+- Python
+- HTML
+- CSS
+- JavaScript
 
----
+Project Status
 
-## Running Tests
+ResQVision AI is a prototype built for hackathon demonstration purposes. Its outputs are illustrative and are not verified real-world disaster assessments.
 
-```bash
-python -m unittest discover -s tests -v
-```
+Disclaimer
+
+This prototype is intended for educational and demonstration purposes only. It is not a substitute for professional emergency services, verified satellite imagery, field assessments or official disaster management decisions.
+
+
